@@ -1,0 +1,30 @@
+{
+  "platos": [
+    {"nombre": "Charquekan", "precio": 35, "imagen": "p01"},
+    {"nombre": "Papas a la Huancaina", "precio": 20, "imagen": "p02"},
+    {"nombre": "Majadito", "precio": 25, "imagen": "p03"},
+    {"nombre": "Pique Macho", "precio": 40, "imagen": "p04"},
+    {"nombre": "Hamburguesa", "precio": 18, "imagen": "p05"},
+    {"nombre": "Silpancho", "precio": 28, "imagen": "p06"},
+    {"nombre": "Plato Paceño", "precio": 30, "imagen": "p07"},
+    {"nombre": "Sajta", "precio": 27, "imagen": "p08"},
+    {"nombre": "Milanesa de Pollo", "precio": 32, "imagen": "p09"},
+    {"nombre": "Ramen", "precio": 45, "imagen": "p10"},
+    {"nombre": "Pollo al Horno", "precio": 33, "imagen": "p11"},
+    {"nombre": "Salchipapa", "precio": 15, "imagen": "p12"},
+    {"nombre": "Calamar", "precio": 60, "imagen": "p13"},
+    {"nombre": "Chicharon de Pollo", "precio": 28, "imagen": "p14"},
+    {"nombre": "Asado", "precio": 55, "imagen": "p15"},
+    {"nombre": "Chicharon de Cerdo", "precio": 40, "imagen": "p16"},
+    {"nombre": "Ispi", "precio": 22, "imagen": "p17"},
+    {"nombre": "Chairo", "precio": 18, "imagen": "p18"},
+    {"nombre": "Pure de Papa", "precio": 12, "imagen": "p19"},
+    {"nombre": "Aji de Fideo", "precio": 20, "imagen": "p20"},
+    {"nombre": "Sushi 1", "precio": 55, "imagen": "p21"},
+    {"nombre": "Sushi 2", "precio": 75, "imagen": "p22"},
+    {"nombre": "Aji de Racacha", "precio": 15, "imagen": "p23"},
+    {"nombre": "Biffe", "precio": 45, "imagen": "p24"},
+    {"nombre": "Salmon", "precio": 70, "imagen": "p25"},
+    {"nombre": "Silpancho Cochabambino", "precio": 35, "imagen": "p26"}
+  ]
+}
